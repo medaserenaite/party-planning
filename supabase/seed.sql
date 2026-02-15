@@ -1,0 +1,8 @@
+-- Seed data is inserted via Netlify Functions in development
+-- This file is intentionally minimal since auth users must be created
+-- through the Supabase Auth API, not raw SQL inserts.
+--
+-- To test locally:
+-- 1. Start the app with `npm run dev`
+-- 2. Sign up via the UI
+-- 3. Create events through the dashboard
